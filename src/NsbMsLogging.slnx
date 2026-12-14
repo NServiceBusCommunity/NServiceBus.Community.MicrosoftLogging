@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="../global.json" />
+    <File Path="../readme.source.md" />
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+  </Folder>
+  <Project Path="NServiceBus.Community.MicrosoftLogging.Hosting/NServiceBus.Community.MicrosoftLogging.Hosting.csproj" />
+  <Project Path="NServiceBus.Community.MicrosoftLogging/NServiceBus.Community.MicrosoftLogging.csproj" />
+  <Project Path="Sample.Hosting/Sample.Hosting.csproj" />
+  <Project Path="Sample/Sample.csproj" />
+  <Project Path="Tests/Tests.csproj" />
+</Solution>
